@@ -44,6 +44,9 @@
   },
   "dependencies": {
     "@datadog/datadog-api-client": "^1.13.0",
+    "@stdlib/stats-base-dists-normal-cdf": "^0.3.1",
+    "@stdlib/stats-ranks": "^0.2.3",
+    "@stdlib/stats-ttest2": "^0.2.3",
     "inquirer": "^9.2.7",
     "minimist": "^1.2.8",
     "picocolors": "1.0.1",
